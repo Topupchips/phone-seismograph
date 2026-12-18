@@ -1,5 +1,8 @@
 # Phone Seismograph
 
+**Try it now on your phone:** https://topupchips.github.io/phone-seismograph/
+
+
 Your phone has a sensor that feels every tiny vibration. This is one web page that reads it and turns your phone into a toy earthquake detector: a live seismograph trace, a "shake detected" trigger, and a log of every shake with its peak and time.
 
 It is a toy. It is not an earthquake warning system. See the limits below.
