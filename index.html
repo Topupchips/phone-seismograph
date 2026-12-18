@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0a0c0f">
+  <title>Phone Seismograph</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Phone Seismograph</h1>
+      <div id="source" class="source">sensor: off</div>
+    </header>
+
+    <div id="banner" class="banner idle">
+      <div id="bannerText">TAP START</div>
+      <div id="bannerSub">Lay the phone flat on a table</div>
+    </div>
+
+    <div class="numbers">
+      <div class="num">
+        <div class="k">Now</div>
+        <div class="v"><span id="now">0.000</span></div>
+        <div class="u">m/s&sup2;</div>
+      </div>
+      <div class="num">
+        <div class="k">Peak</div>
+        <div class="v"><span id="peak">0.000</span></div>
+        <div class="u">m/s&sup2;</div>
+      </div>
+      <div class="num">
+        <div class="k">STA / LTA</div>
+        <div class="v"><span id="ratio">0.0</span></div>
+        <div class="u">trigger at <span id="trigAt">4.0</span></div>
+      </div>
+    </div>
+
+    <canvas id="trace"></canvas>
+
+    <div class="ratiobar"><div id="ratioFill"></div><div id="ratioMark"></div></div>
+
+    <div class="controls">
+      <label for="sens">Sensitivity <span id="sensOut">medium</span></label>
+      <input id="sens" type="range" min="1" max="10" step="1" value="8">
+      <div class="buttons">
+        <button id="start" class="primary">Start</button>
+        <button id="simulate" disabled>Simulate shake</button>
+        <button id="reset" disabled>Reset</button>
+      </div>
+    </div>
+
+    <div class="log">
+      <div class="loghead">
+        <h2>Shake log</h2>
+        <button id="clear" class="small">Clear</button>
+      </div>
+      <ol id="events"><li class="empty">Nothing yet. Tap the table.</li></ol>
+    </div>
+
+    <p class="note">
+      This is a toy, not an earthquake warning system. It cannot tell an
+      earthquake from a door slam, a footstep or a truck. For real alerts use
+      your phone's built-in earthquake alerts and your local authorities.
+    </p>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

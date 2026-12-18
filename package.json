@@ -1,0 +1,11 @@
+{
+  "name": "phone-seismograph",
+  "version": "1.0.0",
+  "description": "Your phone as a toy earthquake detector: DeviceMotion, gravity removal, STA/LTA trigger.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  }
+}
